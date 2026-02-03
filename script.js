@@ -1,5 +1,1 @@
-alert("git")
-alert("git")
-alert("git")
-alert("git")
-alert("git")
+console.log("git.dev")
